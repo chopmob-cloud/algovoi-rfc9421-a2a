@@ -35,3 +35,12 @@ pip install algovoi-rfc9421-a2a
 ```
 
 Apache-2.0.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-rfc9421-signer`](https://github.com/chopmob-cloud/algovoi-rfc9421-signer): the RFC 9421 signer, in Python and TypeScript
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the RFC 9421 verifier reference, in Python and TypeScript
+- [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): content-addressed refs for A2A task delegations
+- [`algovoi-a2a-glink`](https://github.com/chopmob-cloud/algovoi-a2a-glink): the gibberlink and A2A reference implementation
+<!-- related:end -->
